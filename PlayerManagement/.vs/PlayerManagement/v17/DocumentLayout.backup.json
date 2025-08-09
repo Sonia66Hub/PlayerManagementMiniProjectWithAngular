@@ -1,0 +1,399 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Last_Project\\fahim_project\\PlayerManagementMiniProject\\PlayerManagementMiniProject\\PlayerManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A4D8CAD6-5207-4CC2-8941-2AA6201582E0}|PlayerManagement\\PlayerManagement.csproj|c:\\last_project\\fahim_project\\playermanagementminiproject\\playermanagementminiproject\\playermanagement\\playermanagement\\controllers\\playerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4D8CAD6-5207-4CC2-8941-2AA6201582E0}|PlayerManagement\\PlayerManagement.csproj|solutionrelative:playermanagement\\controllers\\playerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4D8CAD6-5207-4CC2-8941-2AA6201582E0}|PlayerManagement\\PlayerManagement.csproj|c:\\last_project\\fahim_project\\playermanagementminiproject\\playermanagementminiproject\\playermanagement\\playermanagement\\controllers\\trainingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4D8CAD6-5207-4CC2-8941-2AA6201582E0}|PlayerManagement\\PlayerManagement.csproj|solutionrelative:playermanagement\\controllers\\trainingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4D8CAD6-5207-4CC2-8941-2AA6201582E0}|PlayerManagement\\PlayerManagement.csproj|c:\\last_project\\fahim_project\\playermanagementminiproject\\playermanagementminiproject\\playermanagement\\playermanagement\\dtos\\managertrainerassignmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4D8CAD6-5207-4CC2-8941-2AA6201582E0}|PlayerManagement\\PlayerManagement.csproj|solutionrelative:playermanagement\\dtos\\managertrainerassignmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4D8CAD6-5207-4CC2-8941-2AA6201582E0}|PlayerManagement\\PlayerManagement.csproj|c:\\last_project\\fahim_project\\playermanagementminiproject\\playermanagementminiproject\\playermanagement\\playermanagement\\controllers\\managerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4D8CAD6-5207-4CC2-8941-2AA6201582E0}|PlayerManagement\\PlayerManagement.csproj|solutionrelative:playermanagement\\controllers\\managerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/PlayerManagementMiniDB/True/SqlTable/dbo.Managers.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4D8CAD6-5207-4CC2-8941-2AA6201582E0}|PlayerManagement\\PlayerManagement.csproj|c:\\last_project\\fahim_project\\playermanagementminiproject\\playermanagementminiproject\\playermanagement\\playermanagement\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4D8CAD6-5207-4CC2-8941-2AA6201582E0}|PlayerManagement\\PlayerManagement.csproj|solutionrelative:playermanagement\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4D8CAD6-5207-4CC2-8941-2AA6201582E0}|PlayerManagement\\PlayerManagement.csproj|c:\\last_project\\fahim_project\\playermanagementminiproject\\playermanagementminiproject\\playermanagement\\playermanagement\\dtos\\trainerreaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4D8CAD6-5207-4CC2-8941-2AA6201582E0}|PlayerManagement\\PlayerManagement.csproj|solutionrelative:playermanagement\\dtos\\trainerreaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4D8CAD6-5207-4CC2-8941-2AA6201582E0}|PlayerManagement\\PlayerManagement.csproj|c:\\last_project\\fahim_project\\playermanagementminiproject\\playermanagementminiproject\\playermanagement\\playermanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A4D8CAD6-5207-4CC2-8941-2AA6201582E0}|PlayerManagement\\PlayerManagement.csproj|solutionrelative:playermanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4D8CAD6-5207-4CC2-8941-2AA6201582E0}|PlayerManagement\\PlayerManagement.csproj|c:\\last_project\\fahim_project\\playermanagementminiproject\\playermanagementminiproject\\playermanagement\\playermanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4D8CAD6-5207-4CC2-8941-2AA6201582E0}|PlayerManagement\\PlayerManagement.csproj|solutionrelative:playermanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4D8CAD6-5207-4CC2-8941-2AA6201582E0}|PlayerManagement\\PlayerManagement.csproj|c:\\last_project\\fahim_project\\playermanagementminiproject\\playermanagementminiproject\\playermanagement\\playermanagement\\models\\trainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4D8CAD6-5207-4CC2-8941-2AA6201582E0}|PlayerManagement\\PlayerManagement.csproj|solutionrelative:playermanagement\\models\\trainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4D8CAD6-5207-4CC2-8941-2AA6201582E0}|PlayerManagement\\PlayerManagement.csproj|c:\\last_project\\fahim_project\\playermanagementminiproject\\playermanagementminiproject\\playermanagement\\playermanagement\\models\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4D8CAD6-5207-4CC2-8941-2AA6201582E0}|PlayerManagement\\PlayerManagement.csproj|solutionrelative:playermanagement\\models\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4D8CAD6-5207-4CC2-8941-2AA6201582E0}|PlayerManagement\\PlayerManagement.csproj|c:\\last_project\\fahim_project\\playermanagementminiproject\\playermanagementminiproject\\playermanagement\\playermanagement\\controllers\\trainerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4D8CAD6-5207-4CC2-8941-2AA6201582E0}|PlayerManagement\\PlayerManagement.csproj|solutionrelative:playermanagement\\controllers\\trainerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4D8CAD6-5207-4CC2-8941-2AA6201582E0}|PlayerManagement\\PlayerManagement.csproj|c:\\last_project\\fahim_project\\playermanagementminiproject\\playermanagementminiproject\\playermanagement\\playermanagement\\controllers\\religionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4D8CAD6-5207-4CC2-8941-2AA6201582E0}|PlayerManagement\\PlayerManagement.csproj|solutionrelative:playermanagement\\controllers\\religionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4D8CAD6-5207-4CC2-8941-2AA6201582E0}|PlayerManagement\\PlayerManagement.csproj|c:\\last_project\\fahim_project\\playermanagementminiproject\\playermanagementminiproject\\playermanagement\\playermanagement\\models\\training.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4D8CAD6-5207-4CC2-8941-2AA6201582E0}|PlayerManagement\\PlayerManagement.csproj|solutionrelative:playermanagement\\models\\training.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4D8CAD6-5207-4CC2-8941-2AA6201582E0}|PlayerManagement\\PlayerManagement.csproj|c:\\last_project\\fahim_project\\playermanagementminiproject\\playermanagementminiproject\\playermanagement\\playermanagement\\models\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4D8CAD6-5207-4CC2-8941-2AA6201582E0}|PlayerManagement\\PlayerManagement.csproj|solutionrelative:playermanagement\\models\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4D8CAD6-5207-4CC2-8941-2AA6201582E0}|PlayerManagement\\PlayerManagement.csproj|c:\\last_project\\fahim_project\\playermanagementminiproject\\playermanagementminiproject\\playermanagement\\playermanagement\\controllers\\skillscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4D8CAD6-5207-4CC2-8941-2AA6201582E0}|PlayerManagement\\PlayerManagement.csproj|solutionrelative:playermanagement\\controllers\\skillscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4D8CAD6-5207-4CC2-8941-2AA6201582E0}|PlayerManagement\\PlayerManagement.csproj|c:\\last_project\\fahim_project\\playermanagementminiproject\\playermanagementminiproject\\playermanagement\\playermanagement\\dtos\\playerreaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4D8CAD6-5207-4CC2-8941-2AA6201582E0}|PlayerManagement\\PlayerManagement.csproj|solutionrelative:playermanagement\\dtos\\playerreaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4D8CAD6-5207-4CC2-8941-2AA6201582E0}|PlayerManagement\\PlayerManagement.csproj|c:\\last_project\\fahim_project\\playermanagementminiproject\\playermanagementminiproject\\playermanagement\\playermanagement\\models\\playertrainingassignment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4D8CAD6-5207-4CC2-8941-2AA6201582E0}|PlayerManagement\\PlayerManagement.csproj|solutionrelative:playermanagement\\models\\playertrainingassignment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4D8CAD6-5207-4CC2-8941-2AA6201582E0}|PlayerManagement\\PlayerManagement.csproj|c:\\last_project\\fahim_project\\playermanagementminiproject\\playermanagementminiproject\\playermanagement\\playermanagement\\controllers\\bloodgroupscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4D8CAD6-5207-4CC2-8941-2AA6201582E0}|PlayerManagement\\PlayerManagement.csproj|solutionrelative:playermanagement\\controllers\\bloodgroupscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4D8CAD6-5207-4CC2-8941-2AA6201582E0}|PlayerManagement\\PlayerManagement.csproj|c:\\last_project\\fahim_project\\playermanagementminiproject\\playermanagementminiproject\\playermanagement\\playermanagement\\playermanagement.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A4D8CAD6-5207-4CC2-8941-2AA6201582E0}|PlayerManagement\\PlayerManagement.csproj|solutionrelative:playermanagement\\playermanagement.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4D8CAD6-5207-4CC2-8941-2AA6201582E0}|PlayerManagement\\PlayerManagement.csproj|c:\\last_project\\fahim_project\\playermanagementminiproject\\playermanagementminiproject\\playermanagement\\playermanagement\\controllers\\sportstypescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4D8CAD6-5207-4CC2-8941-2AA6201582E0}|PlayerManagement\\PlayerManagement.csproj|solutionrelative:playermanagement\\controllers\\sportstypescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4D8CAD6-5207-4CC2-8941-2AA6201582E0}|PlayerManagement\\PlayerManagement.csproj|c:\\last_project\\fahim_project\\playermanagementminiproject\\playermanagementminiproject\\playermanagement\\playermanagement\\controllers\\genderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4D8CAD6-5207-4CC2-8941-2AA6201582E0}|PlayerManagement\\PlayerManagement.csproj|solutionrelative:playermanagement\\controllers\\genderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\fahim\\Desktop\\Team_Project_New\\MiniProject\\PlayerManagement\\PlayerManagement\\Migrations\\20250703220638_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4D8CAD6-5207-4CC2-8941-2AA6201582E0}|PlayerManagement\\PlayerManagement.csproj|c:\\last_project\\fahim_project\\playermanagementminiproject\\playermanagementminiproject\\playermanagement\\playermanagement\\migrations\\20250803094503_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4D8CAD6-5207-4CC2-8941-2AA6201582E0}|PlayerManagement\\PlayerManagement.csproj|solutionrelative:playermanagement\\migrations\\20250803094503_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "20250803094503_init.cs",
+              "DocumentMoniker": "C:\\Last_Project\\fahim_project\\PlayerManagementMiniProject\\PlayerManagementMiniProject\\PlayerManagement\\PlayerManagement\\Migrations\\20250803094503_init.cs",
+              "RelativeDocumentMoniker": "PlayerManagement\\Migrations\\20250803094503_init.cs",
+              "ToolTip": "C:\\Last_Project\\fahim_project\\PlayerManagementMiniProject\\PlayerManagementMiniProject\\PlayerManagement\\PlayerManagement\\Migrations\\20250803094503_init.cs",
+              "RelativeToolTip": "PlayerManagement\\Migrations\\20250803094503_init.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T09:45:03.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Manager.cs",
+              "DocumentMoniker": "C:\\Last_Project\\fahim_project\\PlayerManagementMiniProject\\PlayerManagementMiniProject\\PlayerManagement\\PlayerManagement\\Models\\Manager.cs",
+              "RelativeDocumentMoniker": "PlayerManagement\\Models\\Manager.cs",
+              "ToolTip": "C:\\Last_Project\\fahim_project\\PlayerManagementMiniProject\\PlayerManagementMiniProject\\PlayerManagement\\PlayerManagement\\Models\\Manager.cs",
+              "RelativeToolTip": "PlayerManagement\\Models\\Manager.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwBEAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T09:40:41.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Player.cs",
+              "DocumentMoniker": "C:\\Last_Project\\fahim_project\\PlayerManagementMiniProject\\PlayerManagementMiniProject\\PlayerManagement\\PlayerManagement\\Models\\Player.cs",
+              "RelativeDocumentMoniker": "PlayerManagement\\Models\\Player.cs",
+              "ToolTip": "C:\\Last_Project\\fahim_project\\PlayerManagementMiniProject\\PlayerManagementMiniProject\\PlayerManagement\\PlayerManagement\\Models\\Player.cs",
+              "RelativeToolTip": "PlayerManagement\\Models\\Player.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAuwC0AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T21:38:18.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PlayersController.cs",
+              "DocumentMoniker": "C:\\Last_Project\\fahim_project\\PlayerManagementMiniProject\\PlayerManagementMiniProject\\PlayerManagement\\PlayerManagement\\Controllers\\PlayersController.cs",
+              "RelativeDocumentMoniker": "PlayerManagement\\Controllers\\PlayersController.cs",
+              "ToolTip": "C:\\Last_Project\\fahim_project\\PlayerManagementMiniProject\\PlayerManagementMiniProject\\PlayerManagement\\PlayerManagement\\Controllers\\PlayersController.cs",
+              "RelativeToolTip": "PlayerManagement\\Controllers\\PlayersController.cs",
+              "ViewState": "AgIAABQBAAAAAAAAAADwvyIBAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-04T14:39:23.825Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ManagerTrainerAssignmentDto.cs",
+              "DocumentMoniker": "C:\\Last_Project\\fahim_project\\PlayerManagementMiniProject\\PlayerManagementMiniProject\\PlayerManagement\\PlayerManagement\\DTOs\\ManagerTrainerAssignmentDto.cs",
+              "RelativeDocumentMoniker": "PlayerManagement\\DTOs\\ManagerTrainerAssignmentDto.cs",
+              "ToolTip": "C:\\Last_Project\\fahim_project\\PlayerManagementMiniProject\\PlayerManagementMiniProject\\PlayerManagement\\PlayerManagement\\DTOs\\ManagerTrainerAssignmentDto.cs",
+              "RelativeToolTip": "PlayerManagement\\DTOs\\ManagerTrainerAssignmentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T09:46:30.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ManagersController.cs",
+              "DocumentMoniker": "C:\\Last_Project\\fahim_project\\PlayerManagementMiniProject\\PlayerManagementMiniProject\\PlayerManagement\\PlayerManagement\\Controllers\\ManagersController.cs",
+              "RelativeDocumentMoniker": "PlayerManagement\\Controllers\\ManagersController.cs",
+              "ToolTip": "C:\\Last_Project\\fahim_project\\PlayerManagementMiniProject\\PlayerManagementMiniProject\\PlayerManagement\\PlayerManagement\\Controllers\\ManagersController.cs",
+              "RelativeToolTip": "PlayerManagement\\Controllers\\ManagersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAL8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T09:49:40.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Last_Project\\fahim_project\\PlayerManagementMiniProject\\PlayerManagementMiniProject\\PlayerManagement\\PlayerManagement\\appsettings.json",
+              "RelativeDocumentMoniker": "PlayerManagement\\appsettings.json",
+              "ToolTip": "C:\\Last_Project\\fahim_project\\PlayerManagementMiniProject\\PlayerManagementMiniProject\\PlayerManagement\\PlayerManagement\\appsettings.json",
+              "RelativeToolTip": "PlayerManagement\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-03T21:37:47.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TrainingsController.cs",
+              "DocumentMoniker": "C:\\Last_Project\\fahim_project\\PlayerManagementMiniProject\\PlayerManagementMiniProject\\PlayerManagement\\PlayerManagement\\Controllers\\TrainingsController.cs",
+              "RelativeDocumentMoniker": "PlayerManagement\\Controllers\\TrainingsController.cs",
+              "ToolTip": "C:\\Last_Project\\fahim_project\\PlayerManagementMiniProject\\PlayerManagementMiniProject\\PlayerManagement\\PlayerManagement\\Controllers\\TrainingsController.cs",
+              "RelativeToolTip": "PlayerManagement\\Controllers\\TrainingsController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-04T13:14:57.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "dbo.Managers.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/PlayerManagementMiniDB/True/SqlTable/dbo.Managers.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/PlayerManagementMiniDB/True/SqlTable/dbo.Managers.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-08-03T09:54:28.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Last_Project\\fahim_project\\PlayerManagementMiniProject\\PlayerManagementMiniProject\\PlayerManagement\\PlayerManagement\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "PlayerManagement\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Last_Project\\fahim_project\\PlayerManagementMiniProject\\PlayerManagementMiniProject\\PlayerManagement\\PlayerManagement\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "PlayerManagement\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAcwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T21:48:42.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TrainerReadDto.cs",
+              "DocumentMoniker": "C:\\Last_Project\\fahim_project\\PlayerManagementMiniProject\\PlayerManagementMiniProject\\PlayerManagement\\PlayerManagement\\DTOs\\TrainerReadDto.cs",
+              "RelativeDocumentMoniker": "PlayerManagement\\DTOs\\TrainerReadDto.cs",
+              "ToolTip": "C:\\Last_Project\\fahim_project\\PlayerManagementMiniProject\\PlayerManagementMiniProject\\PlayerManagement\\PlayerManagement\\DTOs\\TrainerReadDto.cs",
+              "RelativeToolTip": "PlayerManagement\\DTOs\\TrainerReadDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T09:20:48.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TrainersController.cs",
+              "DocumentMoniker": "C:\\Last_Project\\fahim_project\\PlayerManagementMiniProject\\PlayerManagementMiniProject\\PlayerManagement\\PlayerManagement\\Controllers\\TrainersController.cs",
+              "RelativeDocumentMoniker": "PlayerManagement\\Controllers\\TrainersController.cs",
+              "ToolTip": "C:\\Last_Project\\fahim_project\\PlayerManagementMiniProject\\PlayerManagementMiniProject\\PlayerManagement\\PlayerManagement\\Controllers\\TrainersController.cs",
+              "RelativeToolTip": "PlayerManagement\\Controllers\\TrainersController.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAIwIAAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T11:00:27.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Training.cs",
+              "DocumentMoniker": "C:\\Last_Project\\fahim_project\\PlayerManagementMiniProject\\PlayerManagementMiniProject\\PlayerManagement\\PlayerManagement\\Models\\Training.cs",
+              "RelativeDocumentMoniker": "PlayerManagement\\Models\\Training.cs",
+              "ToolTip": "C:\\Last_Project\\fahim_project\\PlayerManagementMiniProject\\PlayerManagementMiniProject\\PlayerManagement\\PlayerManagement\\Models\\Training.cs",
+              "RelativeToolTip": "PlayerManagement\\Models\\Training.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T21:44:16.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Trainer.cs",
+              "DocumentMoniker": "C:\\Last_Project\\fahim_project\\PlayerManagementMiniProject\\PlayerManagementMiniProject\\PlayerManagement\\PlayerManagement\\Models\\Trainer.cs",
+              "RelativeDocumentMoniker": "PlayerManagement\\Models\\Trainer.cs",
+              "ToolTip": "C:\\Last_Project\\fahim_project\\PlayerManagementMiniProject\\PlayerManagementMiniProject\\PlayerManagement\\PlayerManagement\\Models\\Trainer.cs",
+              "RelativeToolTip": "PlayerManagement\\Models\\Trainer.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAcwCEAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T09:16:15.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Last_Project\\fahim_project\\PlayerManagementMiniProject\\PlayerManagementMiniProject\\PlayerManagement\\PlayerManagement\\Program.cs",
+              "RelativeDocumentMoniker": "PlayerManagement\\Program.cs",
+              "ToolTip": "C:\\Last_Project\\fahim_project\\PlayerManagementMiniProject\\PlayerManagementMiniProject\\PlayerManagement\\PlayerManagement\\Program.cs",
+              "RelativeToolTip": "PlayerManagement\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T22:00:01.437Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ReligionsController.cs",
+              "DocumentMoniker": "C:\\Last_Project\\fahim_project\\PlayerManagementMiniProject\\PlayerManagementMiniProject\\PlayerManagement\\PlayerManagement\\Controllers\\ReligionsController.cs",
+              "RelativeDocumentMoniker": "PlayerManagement\\Controllers\\ReligionsController.cs",
+              "ToolTip": "C:\\Last_Project\\fahim_project\\PlayerManagementMiniProject\\PlayerManagementMiniProject\\PlayerManagement\\PlayerManagement\\Controllers\\ReligionsController.cs",
+              "RelativeToolTip": "PlayerManagement\\Controllers\\ReligionsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T20:46:12.572Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SkillsController.cs",
+              "DocumentMoniker": "C:\\Last_Project\\fahim_project\\PlayerManagementMiniProject\\PlayerManagementMiniProject\\PlayerManagement\\PlayerManagement\\Controllers\\SkillsController.cs",
+              "RelativeDocumentMoniker": "PlayerManagement\\Controllers\\SkillsController.cs",
+              "ToolTip": "C:\\Last_Project\\fahim_project\\PlayerManagementMiniProject\\PlayerManagementMiniProject\\PlayerManagement\\PlayerManagement\\Controllers\\SkillsController.cs",
+              "RelativeToolTip": "PlayerManagement\\Controllers\\SkillsController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwAQAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T10:03:41.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PlayerReadDto.cs",
+              "DocumentMoniker": "C:\\Last_Project\\fahim_project\\PlayerManagementMiniProject\\PlayerManagementMiniProject\\PlayerManagement\\PlayerManagement\\DTOs\\PlayerReadDto.cs",
+              "RelativeDocumentMoniker": "PlayerManagement\\DTOs\\PlayerReadDto.cs",
+              "ToolTip": "C:\\Last_Project\\fahim_project\\PlayerManagementMiniProject\\PlayerManagementMiniProject\\PlayerManagement\\PlayerManagement\\DTOs\\PlayerReadDto.cs",
+              "RelativeToolTip": "PlayerManagement\\DTOs\\PlayerReadDto.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAiwIcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T22:23:31.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "PlayerTrainingAssignment.cs",
+              "DocumentMoniker": "C:\\Last_Project\\fahim_project\\PlayerManagementMiniProject\\PlayerManagementMiniProject\\PlayerManagement\\PlayerManagement\\Models\\PlayerTrainingAssignment.cs",
+              "RelativeDocumentMoniker": "PlayerManagement\\Models\\PlayerTrainingAssignment.cs",
+              "ToolTip": "C:\\Last_Project\\fahim_project\\PlayerManagementMiniProject\\PlayerManagementMiniProject\\PlayerManagement\\PlayerManagement\\Models\\PlayerTrainingAssignment.cs",
+              "RelativeToolTip": "PlayerManagement\\Models\\PlayerTrainingAssignment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T21:43:49.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BloodGroupsController.cs",
+              "DocumentMoniker": "C:\\Last_Project\\fahim_project\\PlayerManagementMiniProject\\PlayerManagementMiniProject\\PlayerManagement\\PlayerManagement\\Controllers\\BloodGroupsController.cs",
+              "RelativeDocumentMoniker": "PlayerManagement\\Controllers\\BloodGroupsController.cs",
+              "ToolTip": "C:\\Last_Project\\fahim_project\\PlayerManagementMiniProject\\PlayerManagementMiniProject\\PlayerManagement\\PlayerManagement\\Controllers\\BloodGroupsController.cs",
+              "RelativeToolTip": "PlayerManagement\\Controllers\\BloodGroupsController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T20:45:10.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "SportsTypesController.cs",
+              "DocumentMoniker": "C:\\Last_Project\\fahim_project\\PlayerManagementMiniProject\\PlayerManagementMiniProject\\PlayerManagement\\PlayerManagement\\Controllers\\SportsTypesController.cs",
+              "RelativeDocumentMoniker": "PlayerManagement\\Controllers\\SportsTypesController.cs",
+              "ToolTip": "C:\\Last_Project\\fahim_project\\PlayerManagementMiniProject\\PlayerManagementMiniProject\\PlayerManagement\\PlayerManagement\\Controllers\\SportsTypesController.cs",
+              "RelativeToolTip": "PlayerManagement\\Controllers\\SportsTypesController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAkwBEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T20:39:04.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "GendersController.cs",
+              "DocumentMoniker": "C:\\Last_Project\\fahim_project\\PlayerManagementMiniProject\\PlayerManagementMiniProject\\PlayerManagement\\PlayerManagement\\Controllers\\GendersController.cs",
+              "RelativeDocumentMoniker": "PlayerManagement\\Controllers\\GendersController.cs",
+              "ToolTip": "C:\\Last_Project\\fahim_project\\PlayerManagementMiniProject\\PlayerManagementMiniProject\\PlayerManagement\\PlayerManagement\\Controllers\\GendersController.cs",
+              "RelativeToolTip": "PlayerManagement\\Controllers\\GendersController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAswBYAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T21:34:09.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "PlayerManagement.csproj",
+              "DocumentMoniker": "C:\\Last_Project\\fahim_project\\PlayerManagementMiniProject\\PlayerManagementMiniProject\\PlayerManagement\\PlayerManagement\\PlayerManagement.csproj",
+              "RelativeDocumentMoniker": "PlayerManagement\\PlayerManagement.csproj",
+              "ToolTip": "C:\\Last_Project\\fahim_project\\PlayerManagementMiniProject\\PlayerManagementMiniProject\\PlayerManagement\\PlayerManagement\\PlayerManagement.csproj",
+              "RelativeToolTip": "PlayerManagement\\PlayerManagement.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-03T22:21:25.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "20250703220638_init.cs",
+              "DocumentMoniker": "C:\\Users\\fahim\\Desktop\\Team_Project_New\\MiniProject\\PlayerManagement\\PlayerManagement\\Migrations\\20250703220638_init.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Users\\fahim\\Desktop\\Team_Project_New\\MiniProject\\PlayerManagement\\PlayerManagement\\Migrations\\20250703220638_init.cs",
+              "ToolTip": "C:\\Users\\fahim\\Desktop\\Team_Project_New\\MiniProject\\PlayerManagement\\PlayerManagement\\Migrations\\20250703220638_init.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Users\\fahim\\Desktop\\Team_Project_New\\MiniProject\\PlayerManagement\\PlayerManagement\\Migrations\\20250703220638_init.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T22:06:38.559Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

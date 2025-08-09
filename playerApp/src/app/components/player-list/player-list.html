@@ -1,0 +1,78 @@
+<div class="container mt-4">
+  <div class="d-flex justify-content-between align-items-center mb-3">
+    <h2 class="mb-0" style="color:#3a4a5b;">Player List</h2>
+
+    <a routerLink="/player/add" class="btn" style="background-color: #3a4a5b; color: white;">
+      <i class="fas fa-plus-circle me-1"></i> Add Player
+    </a>
+  </div>
+
+  <div *ngIf="players.length > 0; else noPlayers">
+    <div class="table-responsive">
+      <table class="table table-bordered table-hover align-middle text-center shadow">
+        <thead class="table-dark">
+          <tr>
+            <th>Picture</th>
+            <th>Name</th>
+            <th>Date of Birth</th>
+            <th>Phone</th>
+            <th>Email</th>
+            <th>Gender</th>
+            <th>Blood Group</th>
+            <th>Sports Type</th>
+            <th>Trainings</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let player of players">
+            <td>
+              <img [src]="imageUrlBase + player.imageUrl" alt="Picture" style="width: 50px; height: 50px; object-fit: cover; border-radius: 50%;">
+            </td>
+            <td>{{ player.firstName }} {{ player.lastName }}</td>
+            <td>{{ player.dateOfBirth | date: 'mediumDate' }}</td>
+            <td>{{ player.mobileNo }}</td>
+            <td>{{ player.email }}</td>
+            <td><span class="badge bg-info text-dark">{{ player.gender.genderName }}</span></td>
+            <td><span class="badge bg-danger text-light">{{ player.bloodGroup.groupName }}</span></td>
+            <td><span class="badge bg-warning text-dark">{{ player.sportsType.typeName }}</span></td>
+            <td>
+              <ul class="list-unstyled mb-0">
+                <li *ngFor="let t of player.playerTrainingAssignments">
+                  <strong>{{ t.trainingName }}</strong><br />
+                  <small>{{ t.trainingDate | date: 'shortDate' }} - {{ t.duration }} hours </small><br />
+                  <small class="text-muted">({{ t.venue }})</small>
+                </li>
+              </ul>
+            </td>
+            <td>
+              <a [routerLink]="['/player/edit', player.playerId]" class="btn btn-outline-success btn-sm me-1">
+                <i class="fas fa-edit"></i>
+              </a>
+              <button (click)="deletePlayer(player.playerId)" class="btn btn-outline-danger btn-sm">
+                <i class="fas fa-trash-alt"></i>
+              </button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <ng-template #noPlayers>
+    <div class="alert alert-warning text-center mt-4">
+      <i class="fas fa-info-circle me-1"></i> No players found.
+    </div>
+  </ng-template>
+</div>
+
+<style>
+  .table th,
+  .table td {
+    vertical-align: middle;
+  }
+  .btn i {
+    margin-right: 3px;
+  }
+  
+</style>

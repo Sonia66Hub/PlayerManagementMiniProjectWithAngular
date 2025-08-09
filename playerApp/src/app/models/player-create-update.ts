@@ -1,0 +1,21 @@
+export interface PlayerCreateUpdate {
+    playerId?:number,
+    firstName:string,
+    lastName:string,
+    dateOfBirth:Date,
+    fathersName:string,
+    mothersName:string,
+    mobileNo:string,
+    pictureFile?: File | null,
+    imageName?:string,
+    nidNumber:string,
+    email:string,
+    height:number,
+    playerWeight:number,
+    sportsTypeId:number,
+    bloodGroupId:number,
+    religionId:number,
+    genderId:number,
+    lastEducationalQualification:string,
+    playerTrainingAssignmentsJson:string
+}

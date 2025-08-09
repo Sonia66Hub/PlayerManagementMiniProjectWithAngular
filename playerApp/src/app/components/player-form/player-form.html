@@ -1,0 +1,158 @@
+<div class="container mt-4">
+  <div class="card shadow-lg border-0">
+    <div class="card-header text-white text-center py-4" style="background: linear-gradient(to right, #222f3e, #3399ff);">
+      <h2 class="fw-bold mb-0">
+        <i class="fas fa-user-edit me-2"></i> {{ isEditMode ? 'Edit Player' : 'Create New Player' }}
+      </h2>
+    </div>
+
+
+    <div class="card-body bg-light p-4">
+      <form [formGroup]="playerForm" (ngSubmit)="onSubmit()">
+        <div class="p-3 rounded mb-4" style="background-color: #ffffff; border: 1px solid #dee2e6;">
+          <h4 class="fw-semibold border-bottom pb-4 mb-4 text-center" style="color:#3a4a5b;">Player Details</h4>
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label for="firstName" class="form-label">First Name</label>
+              <input placeholder="Enter your first name" type="text" id="firstName" formControlName="firstName" class="form-control shadow-sm rounded" [ngClass]="{ 'is-invalid': playerForm.get('firstName')?.invalid && playerForm.get('firstName')?.touched }">
+              <div *ngIf="playerForm.get('firstName')?.invalid && playerForm.get('firstName')?.touched" class="invalid-feedback">What's your name?</div>
+            </div>
+            <div class="col-md-6">
+              <label for="lastName" class="form-label">Last Name</label>
+              <input placeholder="Enter your last name" type="text" id="lastName" formControlName="lastName" class="form-control shadow-sm rounded" [ngClass]="{ 'is-invalid': playerForm.get('lastName')?.invalid && playerForm.get('lastName')?.touched }">
+              <div *ngIf="playerForm.get('lastName')?.invalid && playerForm.get('lastName')?.touched" class="invalid-feedback">What's your name?</div>
+            </div>
+            <div class="col-md-6">
+              <label for="fathersName" class="form-label">Father's Name</label>
+              <input placeholder="Enter father's full name" type="text" id="fathersName" formControlName="fathersName" class="form-control shadow-sm rounded">
+            </div>
+            <div class="col-md-6">
+              <label for="mothersName" class="form-label">Mother's Name</label>
+              <input placeholder="Enter mother's full name" type="text" id="mothersName" formControlName="mothersName" class="form-control shadow-sm rounded">
+            </div>
+            <div class="col-md-6">
+              <label for="mobileNo" class="form-label">Phone</label>
+              <input placeholder="+880 17 XXXXXXXX" type="text" id="mobileNo" formControlName="mobileNo" class="form-control shadow-sm rounded">
+            </div>
+            <div class="col-md-6">
+              <label for="email" class="form-label">Email</label>
+              <input placeholder="example@email.com" type="text" id="email" formControlName="email" class="form-control shadow-sm rounded">
+            </div>
+            <div class="col-md-6">
+              <label for="dateOfBirth" class="form-label">Date of Birth</label>
+              <input type="date" id="dateOfBirth" formControlName="dateOfBirth" class="form-control shadow-sm rounded">
+            </div>
+            <div class="col-md-6">
+              <label for="nidNumber" class="form-label">NID Number</label>
+              <input placeholder="e.g. 19901234567890123" type="text" id="nidNumber" formControlName="nidNumber" class="form-control shadow-sm rounded">
+            </div>
+            <div class="col-md-6">
+              <label for="bloodGroupId" class="form-label">Blood Group</label>
+              <select class="form-select shadow-sm rounded" id="bloodGroupId" formControlName="bloodGroupId">
+                <option [ngValue]="null">-- Select Blood Group --</option>
+                <option *ngFor="let b of bloodGroups" [ngValue]="b.bloodGroupId">{{ b.groupName }}</option>
+              </select>
+            </div>
+            <div class="col-md-6">
+              <label for="playerWeight" class="form-label">Weight</label>
+              <input type="number" id="playerWeight" formControlName="playerWeight" step="0.1" min="0" class="form-control shadow-sm rounded">
+            </div>
+            <div class="col-md-6">
+              <label for="height" class="form-label">Height</label>
+              <input type="number" id="height" formControlName="height" step="0.01" min="0" class="form-control shadow-sm rounded">
+            </div>
+            <div class="col-md-6">
+              <label for="religionId" class="form-label">Religion</label>
+              <select class="form-select shadow-sm rounded" id="religionId" formControlName="religionId">
+                <option value="">-- Select Religion --</option>
+                <option *ngFor="let r of religions" [value]="r.religionId">{{ r.religionName }}</option>
+              </select>
+            </div>
+            <div class="col-md-12">
+              <label class="form-label">Gender</label><br>
+              <div *ngFor="let g of genders" class="form-check form-check-inline">
+                <input type="radio" class="form-check-input" [id]="'gender' + g.genderId" [value]="g.genderId" formControlName="genderId">
+                <label class="form-check-label" [for]="'gender' + g.genderId">
+                  {{ g.genderName }}
+                </label>
+              </div>
+            </div>
+            <div class="col-md-12">
+              <label for="sportsTypeId" class="form-label">Sports Type</label>
+              <select class="form-select shadow-sm rounded" id="sportsTypeId" formControlName="sportsTypeId">
+                <option value="">-- Select Sports Type --</option>
+                <option *ngFor="let s of sportsTypes" [value]="s.sportsTypeId">{{ s.typeName }}</option>
+              </select>
+            </div>
+            <div class="col-md-12">
+              <label for="lastEducationalQualification" class="form-label">Last Educational Qualification</label>
+              <input placeholder="e.g Graduation" type="text" id="lastEducationalQualification" formControlName="lastEducationalQualification" class="form-control shadow-sm rounded">
+            </div>
+            <div class="col-md-12">
+              <label for="pictureFile" class="form-label">Upload Picture</label>
+              <input type="file" id="pictureFile" class="form-control shadow-sm rounded" (change)="onFileSelected($event)" accept="image/*">
+              <div *ngIf="imagePreviewUrl || (isEditMode && currentPicture)" class="mt-2">
+                <img [src]="imagePreviewUrl || (imageUrlBase + currentPicture)" alt="Picture Preview" class="img-thumbnail rounded shadow" style="max-width: 100px;">
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="p-3 rounded mb-4 mt-5" style="background-color: #ffffff; border: 1px solid #dee2e6;">
+          <h4 class="fw-semibold border-bottom pb-4 mb-4 text-center" style="color:#3a4a5b;">Training Details</h4>
+          <div formArrayName="playerTrainings">
+            <div *ngFor="let trainingCtrl of playerTrainings.controls; let i = index" [formGroupName]="i" class="border rounded p-3 bg-white mb-3 shadow-sm">
+              <div class="row g-3">
+                <div class="col-md-4">
+                  <label class="form-label">Training Name</label>
+                  <input type="text" class="form-control" formControlName="trainingName" placeholder="Enter training name">
+                </div>
+                <div class="col-md-3">
+                  <label class="form-label">Date</label>
+                  <input type="date" class="form-control" formControlName="trainingDate">
+                </div>
+                <div class="col-md-2">
+                  <label class="form-label">Duration</label>
+                  <input type="number" class="form-control" formControlName="duration" min="1">
+                </div>
+                <div class="col-md-3">
+                  <label class="form-label">Venue</label>
+                  <input type="text" class="form-control" formControlName="venue">
+                </div>
+              </div>
+              <div class="text-end mt-3">
+                <button class="btn btn-outline-danger btn-sm" type="button" (click)="removePlayerTraining(i)">
+                  <i class="fas fa-trash"></i> Remove
+                </button>
+              </div>
+            </div>
+            <div class="text-center">
+              <button class="btn btn-outline-primary btn-sm" type="button" (click)="addPlayerTraining()">
+                <i class="fas fa-plus"></i> Add Training
+              </button>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="text-center mt-4 pt-4 border-top">
+          <button type="submit" class="btn btn-success px-4 me-2" [disabled]="playerForm.invalid">
+            <i class="fas fa-save me-1"></i> {{ isEditMode ? 'Update' : 'Create' }}
+          </button>
+          <a routerLink="/candidates" class="btn btn-secondary px-4">
+            <i class="fas fa-arrow-left me-1"></i> Back to List
+          </a>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+
+
+<style>
+  .form-control, .btn {
+    transition: all 0.2s ease-in-out;
+  }
+  
+</style>

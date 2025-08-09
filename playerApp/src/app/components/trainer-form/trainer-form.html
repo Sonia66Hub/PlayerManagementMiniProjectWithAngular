@@ -1,0 +1,126 @@
+<div class="container mt-4">
+  <div class="card shadow-lg border-0">
+    <div class="card-header text-white text-center py-4" style="background: linear-gradient(to right, #222f3e, #3399ff);">
+      <h2 class="fw-bold mb-0">
+        <i class="fas fa-user-edit me-2"></i> {{ isEditMode ? 'Edit Trainer' : 'Create New Trainer' }}
+      </h2>
+    </div>
+
+    <div class="card-body bg-light p-4">
+      <form [formGroup]="trainerForm" (ngSubmit)="onSubmit()">
+        <!-- Trainer Details -->
+        <div class="p-3 rounded mb-4" style="background-color: #ffffff; border: 1px solid #dee2e6;">
+          <h4 class="fw-semibold border-bottom pb-4 mb-4 text-center" style="color:#3a4a5b;">Trainer Details</h4>
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label for="trainerName" class="form-label">Trainer Name</label>
+              <input type="text" id="trainerName" formControlName="trainerName" class="form-control shadow-sm rounded"
+                [ngClass]="{'is-invalid': trainerForm.get('trainerName')?.invalid && trainerForm.get('trainerName')?.touched}">
+              <div *ngIf="trainerForm.get('trainerName')?.invalid && trainerForm.get('trainerName')?.touched" class="invalid-feedback">
+                Trainer Name is required.
+              </div>
+            </div>
+
+            <div class="col-md-6 d-flex align-items-center pt-md-4">
+              <div class="form-check">
+                <input type="checkbox" id="isExperienced" formControlName="isExperienced" class="form-check-input">
+                <label for="isExperienced" class="form-check-label">Is Experienced</label>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <label for="email" class="form-label">Email</label>
+              <input type="email" id="email" formControlName="email" class="form-control shadow-sm rounded"
+                [ngClass]="{'is-invalid': trainerForm.get('email')?.invalid && trainerForm.get('email')?.touched}">
+              <div *ngIf="trainerForm.get('email')?.invalid && trainerForm.get('email')?.touched" class="invalid-feedback">
+                Enter a valid email.
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <label for="mobileNo" class="form-label">Phone</label>
+              <input type="text" id="mobileNo" formControlName="mobileNo" class="form-control shadow-sm rounded"
+                [ngClass]="{'is-invalid': trainerForm.get('mobileNo')?.invalid && trainerForm.get('mobileNo')?.touched}">
+              <div *ngIf="trainerForm.get('mobileNo')?.invalid && trainerForm.get('mobileNo')?.touched" class="invalid-feedback">
+                Phone Number is required.
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <label for="dateOfBirth" class="form-label">Date of Birth</label>
+              <input type="date" id="dateOfBirth" formControlName="dateOfBirth" class="form-control shadow-sm rounded"
+                [ngClass]="{'is-invalid': trainerForm.get('dateOfBirth')?.invalid && trainerForm.get('dateOfBirth')?.touched}">
+              <div *ngIf="trainerForm.get('dateOfBirth')?.invalid && trainerForm.get('dateOfBirth')?.touched" class="invalid-feedback">
+                Date of Birth is required.
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <label for="pictureFile" class="form-label">Picture</label>
+              <input type="file" id="pictureFile" class="form-control shadow-sm rounded" (change)="onFileSelected($event)" accept="image/*">
+              <div *ngIf="imagePreviewUrl || (isEditMode && currentPicture)" class="mt-2">
+                <img [src]="imagePreviewUrl || (imageUrlBase + currentPicture)" alt="Picture Preview" class="img-thumbnail rounded shadow" style="max-width: 100px;">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trainer Skills -->
+        <div class="p-3 rounded mb-4" style="background-color: #ffffff; border: 1px solid #dee2e6;">
+          <h4 class="fw-semibold border-bottom pb-4 mb-4 text-center" style="color:#3a4a5b;">Trainer Skills</h4>
+          <div formArrayName="trainerSkills">
+            <div *ngFor="let skillGroup of trainerSkills.controls; let i = index" [formGroupName]="i" class="border rounded p-3 bg-white mb-3 shadow-sm">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label">Skill</label>
+                  <select formControlName="skillId" class="form-select shadow-sm rounded"
+                    [class.is-invalid]="skillGroup.get('skillId')?.invalid && skillGroup.get('skillId')?.touched">
+                    <option [ngValue]="0" disabled>Select a Skill</option>
+                    <option *ngFor="let skill of skills" [ngValue]="skill.skillId">{{ skill.skillName }}</option>
+                  </select>
+                  <div *ngIf="skillGroup.get('skillId')?.invalid && skillGroup.get('skillId')?.touched" class="invalid-feedback">
+                    Skill is required.
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <label class="form-label">Experience (Years)</label>
+                  <input type="number" formControlName="experience" class="form-control shadow-sm rounded"
+                    [class.is-invalid]="skillGroup.get('experience')?.invalid && skillGroup.get('experience')?.touched">
+                  <div *ngIf="skillGroup.get('experience')?.invalid && skillGroup.get('experience')?.touched" class="invalid-feedback">
+                    Experience is required and must be non-negative.
+                  </div>
+                </div>
+                <div class="col-md-2 d-flex align-items-end">
+                  <button type="button" class="btn btn-outline-danger btn-sm w-100" (click)="removeTrainerSkill(i)">
+                    <i class="fas fa-trash"></i> Remove
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="text-center">
+              <button type="button" class="btn btn-outline-primary btn-sm" (click)="addTrainerSkill()">
+                <i class="fas fa-plus"></i> Add Skill
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Submit Buttons -->
+        <div class="text-center mt-4 pt-4 border-top">
+          <button type="submit" class="btn btn-success px-4 me-2" [disabled]="trainerForm.invalid">
+            <i class="fas fa-save me-1"></i> {{ isEditMode ? 'Update' : 'Create' }}
+          </button>
+          <a routerLink="/trainers" class="btn btn-secondary px-4">
+            <i class="fas fa-arrow-left me-1"></i> Back to List
+          </a>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+
+<style>
+  .form-control, .btn {
+    transition: all 0.2s ease-in-out;
+  }
+</style>

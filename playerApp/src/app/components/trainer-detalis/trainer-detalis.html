@@ -1,0 +1,94 @@
+<div class="container my-5">
+  <div class="row justify-content-center">
+    <div class="col-md-8 col-lg-7">
+      <div *ngIf="trainer; else loadingTemplate">
+        <div class="card shadow-lg border-0 rounded-3">
+          <div class="card-header bg-gradient-primary text-white text-center py-3 rounded-top-3">
+            <h2 class="mb-0 fs-4">Trainer Profile</h2>
+          </div>
+          <div class="card-body p-4">
+            <div class="text-center mb-4">
+              <img
+                *ngIf="trainer.picture; else noPicture"
+                [src]="imageUrlBase + trainer.picture"
+                alt="Trainer Picture"
+                class="img-fluid rounded-circle"
+                style="width: 150px; height: 150px; object-fit: cover;"
+              />
+              <ng-template #noPicture>
+                <div class="bg-secondary rounded-circle d-inline-block" style="width: 150px; height: 150px; line-height: 150px; color: white;">
+                  No Image
+                </div>
+              </ng-template>
+            </div>
+
+            <h5 class="card-title text-primary mb-3 text-center fs-3">
+              {{ trainer.trainerName }}
+            </h5>
+            <hr class="my-3" />
+
+            <div class="row mb-3">
+              <div class="col-sm-6">
+                <p class="mb-1"><strong>Date of Birth:</strong></p>
+                <p class="fw-bold">
+                  {{ trainer.dateOfBirth ? (trainer.dateOfBirth | date: 'mediumDate') : 'N/A' }}
+                </p>
+              </div>
+              <div class="col-sm-6">
+                <p class="mb-1"><strong>Phone:</strong></p>
+                <p class="fw-bold">{{ trainer.mobileNo || 'N/A' }}</p>
+              </div>
+            </div>
+
+            <div class="mb-3">
+              <p class="mb-1"><strong>Email:</strong></p>
+              <p class="fw-bold">{{ trainer.email || 'N/A' }}</p>
+            </div>
+            <div class="mb-3">
+              <p class="mb-1"><strong>Experienced:</strong></p>
+              <p class="fw-bold">{{ trainer.isExperienced ? 'Yes' : 'No' }}</p>
+            </div>
+
+            <h6 class="mt-4 mb-2 text-secondary">Skills:</h6>
+            <ul
+              *ngIf="trainer.trainerSkills && trainer.trainerSkills.length > 0; else noSkills"
+              class="list-group list-group-flush mb-4"
+            >
+              <li
+                *ngFor="let cs of trainer.trainerSkills"
+                class="list-group-item d-flex justify-content-between align-items-center px-0 py-2"
+              >
+                <span>{{ cs.skill?.skillName || 'Unknown Skill' }}</span>
+                <span class="badge bg-primary rounded-pill">
+                  {{ cs.experience }} years
+                </span>
+              </li>
+            </ul>
+            <ng-template #noSkills>
+              <p class="text-muted fst-italic">No skills listed.</p>
+            </ng-template>
+
+            <div class="d-grid gap-2 d-md-flex mt-4 pt-3 border-top">
+              <a [routerLink]="['/edit', trainer.trainerId]" class="btn btn-warning">
+                Edit
+              </a>
+              <button (click)="deleteTrainer(trainer.trainerId)" class="btn btn-danger">
+                Delete
+              </button>
+              <a routerLink="/trainers" class="btn btn-secondary">Back to List</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <ng-template #loadingTemplate>
+        <div class="text-center py-5">
+          <div class="spinner-border text-primary" role="status">
+            <span class="visually-hidden">Loading...</span>
+          </div>
+          <p class="mt-3 text-muted">Loading trainer details...</p>
+        </div>
+      </ng-template>
+    </div>
+  </div>
+</div>

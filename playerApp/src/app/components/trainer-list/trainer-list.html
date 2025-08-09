@@ -1,0 +1,85 @@
+<div class="container mt-4">
+  <div class="d-flex justify-content-between align-items-center mb-3">
+    <h2 class="mb-0" style="color:#3a4a5b;">Trainer List</h2>
+
+    <a routerLink="/create" class="btn" style="background-color: #3a4a5b; color: white;">
+      <i class="fas fa-plus-circle me-1"></i> Add Trainer
+    </a>
+  </div>
+
+  <div *ngIf="trainers.length > 0; else noTrainers">
+    <div class="table-responsive">
+      <table class="table table-bordered table-hover align-middle text-center shadow">
+        <thead class="table-dark">
+          <tr>
+            <th>Picture</th>
+            <th>Trainer Name</th>
+            <th>Date of Birth</th>
+            <th>Mobile No</th>
+            <th>Email</th>
+            <th>Is Experienced?</th>
+            <th>Skills</th>
+            <th>Experience (Years)</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let trainer of trainers">
+            <td>
+              <img [src]="imageUrlBase + trainer.picture" alt="Picture" style="width: 50px; height: 50px; object-fit: cover; border-radius: 50%;">
+            </td>
+            <td>{{ trainer.trainerName }}</td>
+            <td>{{ trainer.dateOfBirth | date: 'mediumDate' }}</td>
+            <td>{{ trainer.mobileNo }}</td>
+            <td>{{ trainer.email }}</td>
+            <td>
+              <span *ngIf="trainer.isExperienced" class="badge bg-success">Yes</span>
+              <span *ngIf="!trainer.isExperienced" class="badge bg-danger">No</span>
+            </td>
+            <td>
+              <ul class="list-unstyled mb-0">
+                <li *ngFor="let cs of trainer.trainerSkills">
+                  <span class="badge bg-info text-dark">{{ cs.skillName }}</span>
+                </li>
+              </ul>
+            </td>
+            <td>
+              <ul class="list-unstyled mb-0">
+                <li *ngFor="let cs of trainer.trainerSkills">
+                  <span class="badge bg-warning text-dark">{{ cs.experience }}</span>
+                </li>
+              </ul>
+            </td>
+            <td>
+              <a [routerLink]="['/details', trainer.trainerId]" class="btn btn-outline-primary btn-sm me-1">
+                <i class="fas fa-eye"></i>
+              </a>
+              <a [routerLink]="['/edit', trainer.trainerId]" class="btn btn-outline-success btn-sm me-1">
+                <i class="fas fa-edit"></i>
+              </a>
+              <button (click)="deleteTrainer(trainer.trainerId)" class="btn btn-outline-danger btn-sm">
+                <i class="fas fa-trash-alt"></i>
+              </button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <ng-template #noTrainers>
+    <div class="alert alert-warning text-center mt-4">
+      <i class="fas fa-info-circle me-1"></i> No trainers found.
+    </div>
+  </ng-template>
+</div>
+
+<style>
+  .table th,
+  .table td {
+    vertical-align: middle;
+  }
+  .btn i {
+    margin-right: 3px;
+  }
+</style>
